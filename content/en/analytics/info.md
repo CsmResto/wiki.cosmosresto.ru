@@ -43,6 +43,17 @@ How data for several selected locations is combined is set in the **Location Mod
 
 The period is calculated by cash shifts: the data includes shifts opened within the selected date range.
 
+You can set the period with dates in the calendar or select a preset period from the list to the left of the calendar, for example **Last 30 Days** or **Last Quarter**. Preset period dates are calculated from the current day:
+
+- **Last 7 Days**, **Last 14 Days**, **Last 30 Days**, **Last 90 Days** - the specified number of full days, the current day is not included.
+- **Last 3 Months** - the three previous full months, the current month is not included.
+- **Last 3 Months Including This Month** - the two previous months and the entire current month, up to its last day.
+- **This Quarter** - the entire current quarter, up to its last day.
+
+![Period](/en/images/analytics/period-en.png)
+
+[[delimiter rows=1]]
+
 ### 3. Location Mode
 
 Defines how data for the selected locations is displayed:
@@ -173,6 +184,8 @@ The finished file is saved in the **Export** section at the bottom of the side m
 Master Chart settings are kept during the current session. You can go to another section and return to the Master Chart without having to configure it again.
 
 To save a configured Master Chart for later use, click the save icon in the upper-right corner of the chart or table. The report saves the selected locations, period, metrics, and filters, as well as the current view mode — **Chart** or **Table**.
+
+If a preset period is selected from the list, the report saves the period itself, not specific dates: each time the report is opened, the dates are recalculated from the current day. If the period is set with dates in the calendar, the report saves these dates.
 
 ![Save](/en/images/analytics/save-en.png)
 
