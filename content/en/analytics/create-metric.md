@@ -106,9 +106,24 @@ Frequency and behavior:
 
 #### **Guest Base**
 
-- Guest Base — the total number of unique guests accumulated by a certain date. The base includes guests who have at least one order or reservation in the selected locations.
+- Guest Base — the total number of unique guests accumulated by a certain date. Which guests are included in the base is set in the **Guest Base** field.
 
-### 4. Segment
+### 4. Guest Base
+
+Available for the **Guest Base** category. Defines the initial list of guests the metric is calculated for:
+
+- **Selected locations** - guests who have at least one order or reservation in the selected locations. This is the default value.
+- **Selected locations + guests without checks or reservations** - guests from the previous option and guests who have no orders and no reservations in any location.
+- **Guests without checks or reservations only** - only guests who have no orders and no reservations in any location. The selected locations do not affect the metric value.
+
+A guest without orders or reservations is counted in the base from the date their profile was created. After the first order or reservation, the guest is counted in the base of the corresponding location.
+
+With the **Selected locations + guests without checks or reservations** option, guests without orders or reservations are not linked to any location, so:
+
+- in the **Separately** mode, they are displayed separately on the chart and in the table, under the name **Without location**.
+- in the **One VS Others** mode, they are included in the other locations.
+
+### 5. Segment
 
 Available for the **Sales by Guests** and **Guest Base** categories.
 
@@ -118,7 +133,7 @@ You can use static and dynamic segments created in the [**Guest Segments**](/en/
 
 The metric is calculated using the current segment composition as of its last update, not the composition for the selected period. If the segment is deleted, the metric is calculated for **All Guests**.
 
-### 5. Display Settings
+### 6. Display Settings
 
 The set of available display settings depends on the selected metric.
 
