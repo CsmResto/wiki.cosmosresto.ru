@@ -32,9 +32,12 @@ In the panel that opens, you can:
 
 By default, the table displays the following columns:
 
-- **Response At** — date and time the response was submitted by the respondent.
+- **Response At** — date and time the response was submitted by the respondent. Empty until the survey is submitted.
+- **Opened At** — when the respondent first opened the survey.
+- **Last Activity** — when the respondent last opened the survey, started filling it in, moved to the next page, or submitted the response.
 - **Survey Name**
 - **Location** — the location associated with the response. Automatically determined for responses from an automatic mailing based on the `Closed check` trigger; in other cases it may be absent.
+- **Response Status** — `Opened`, `Started` or `Submitted`. One completion is one row: when the status changes, the row is updated and no new row appears.
 - **Response Source** — shows how the response entered the system: `Mailing`, `Public link` or `Entered manually`.
 - **Added By** — for a manual response, shows the employee who entered the data.
 - **Guest**
@@ -45,6 +48,7 @@ By default, the table displays the following columns:
 The following columns can be enabled additionally. When enabled, they appear in the table according to the column order in the settings:
 
 - **Response**
+- **Questions Answered** — how many answered questions have already been saved. Answers are saved when the respondent moves to the next page and when the survey is submitted.
 - **Channel** — delivery channel, if the survey was sent via mailing. For a public link and manual entry, the field may be empty.
 - **Trigger** — the event after which the mailing was sent.
 - **Triggered At** — date and time of the event.
@@ -77,7 +81,7 @@ The following columns can be enabled additionally. When enabled, they appear in 
 
 ### Period
 
-The **Period** filter limits responses by the date they were received. The maximum date is the current day.
+The **Period** filter selects responses by a date that depends on the response status: `Opened` — by the opening date, `Started` — by the date filling in started, `Submitted` — by the response date. So one completion can move to a different period when its status changes. The maximum date is the current day.
 
 **Depending on the available data, responses can be filtered by the following parameters:**
 
@@ -110,13 +114,14 @@ The details window may display:
 - Location;
 - Survey name;
 - Date and time of response;
+- Response status, number of answered questions, opening date and last activity;
 - Response source;
 - Employee who added the manual response;
 - Device;
 - Check number, if the response is linked to a check;
 - Tables;
 - Employees who served the guest;
-- Answers to the survey questions.
+- Answers to the survey questions. If the survey has not been submitted yet, answers from the pages already completed are shown.
 
 ## Adding a Response Manually
 
