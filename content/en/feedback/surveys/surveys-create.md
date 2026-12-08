@@ -3,7 +3,7 @@ title: Creating and Configuring a Survey
 description: Creating a survey, configuring questions, screens, transition conditions and appearance.
 summary: "Survey details, page types, and question types"
 order: 2
-updatedAt: 2026-08-24
+updatedAt: 2026-12-08
 ---
 
 The builder allows you to assemble a survey from pages and questions, configure the completion scenario and design the form for the respondent.
@@ -157,6 +157,8 @@ The **Input** type is used for text responses and contact data. Within one quest
 - **Title**
 - **Required**
 - **Mask** — determines the format and validation rules for the entered value. Available masks: `Text`, `First name`, `Last name`, `Phone`, `Email`, `Number`, `Date` (in DD.MM.YYYY format).
+- **Acceptable range of values** — for the `Number` mask only: the minimum and maximum number the respondent can enter, for example an age from 18 to 99.
+- **Acceptable range of dates** — for the `Date` mask only: the minimum and maximum date the respondent can enter or select in the calendar.
 
 ## Step 3. Conditions
 
