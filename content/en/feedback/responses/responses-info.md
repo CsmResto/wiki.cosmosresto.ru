@@ -3,7 +3,7 @@ title: Responses and Working with Responses
 description: Viewing, filtering, manually adding and deleting survey responses.
 summary: "Viewing, filtering, adding, and deleting responses"
 order: 1
-updatedAt: 2026-08-24
+updatedAt: 2026-12-08
 ---
 
 The **Responses** section is used for viewing and analyzing survey results. Responses can be opened within a specific survey or in the general table across all available surveys.
@@ -81,20 +81,19 @@ The **Period** filter limits responses by the date they were received. The maxim
 
 **Depending on the available data, responses can be filtered by the following parameters:**
 
-- **Trigger date**
-- **Response source**
+- **Added By** — the employee who added the manual response, or the system;
 - **Channel**
-- **Who added** — the employee who added the manual response, or the system;
-- **Served by** — the employee associated with the event;
-- **Ratings** — a rating value, including `NPS`, with a comparison condition (`≥`, `>`, `≤`, `<`, `=`, `≠`) or a range of values; if a response has several ratings, a match on at least one is sufficient;
-- **Tables**
-- **Has text responses**
 - **Device**
-
-**In the general table, the following are additionally available:**
-
-- **Locations** — including the option `No location`;
-- **Survey** — filter by survey name. The list includes published and unpublished surveys; drafts are not displayed.
+- **Guest** — one or more guests. Start typing a name, phone number, or card number and select the guest from the list;
+- **Has Text Responses**
+- **Locations** — general table only, including the option `No location`;
+- **Ratings** — a rating value, including `NPS`, with a comparison condition (`≥`, `>`, `≤`, `<`, `=`, `≠`) or a range of values; if a response has several ratings, a match on at least one is sufficient;
+- **Response Source**
+- **Response Status** — `Opened`, `Started` or `Submitted`;
+- **Served By** — the employee associated with the event;
+- **Survey** — general table only, filter by survey name. The list includes published and unpublished surveys; drafts are not displayed;
+- **Tables**
+- **Triggered At**
 
 ## Viewing a Response
 
