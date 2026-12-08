@@ -3,7 +3,7 @@ title: Creating and Configuring a Survey
 description: Creating a survey, configuring questions, screens, transition conditions and appearance.
 summary: "Survey details, page types, and question types"
 order: 2
-updatedAt: 2026-08-24
+updatedAt: 2026-12-08
 ---
 
 The builder allows you to assemble a survey from pages and questions, configure the completion scenario and design the form for the respondent.
@@ -141,6 +141,7 @@ The **Choice** type allows you to offer the respondent ready-made answer options
 **Available settings:**
 
 - **Choice type** — Single or multiple choice.
+- **Max Selected Options** — for multiple choice only: how many options the respondent can select in one response. When the limit is reached, the remaining options become unavailable until the respondent deselects one of the selected options. The **Other answer** option counts as one selected option. If the field is empty, there is no limit. A new limit applies to new submissions; responses received earlier are not changed.
 - **Answer options**
 - **Other answer** — adds an option, upon selection of which the respondent enters their own text. For the custom option, you can change the name and configure the requirement and length of the entered text.
 
