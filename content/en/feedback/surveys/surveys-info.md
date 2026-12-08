@@ -3,7 +3,7 @@ title: Surveys
 description: A tool for creating surveys, collecting feedback from guests and analyzing the received responses.
 summary: "Survey list, statuses, and lifecycle"
 order: 1
-updatedAt: 2026-08-24
+updatedAt: 2026-12-08
 ---
 
 **Surveys** help you collect feedback from guests after a visit, obtain ratings and comments, and then analyze the responses in CosmosResto.
@@ -47,12 +47,14 @@ The table can display the following data:
 
 - **Creation date**
 - **Publication date** — date and time of the last publication. Displayed for published surveys and updated with each publication.
-- **Name**
+- **Name** — the column can be sorted alphabetically.
 - **Location**
 - **Responses** — the number of active responses for the survey. The value is not reset after unpublishing or republishing.
 - **In guest statistics** — shows whether the survey has at least one question with the `Include in guest statistics` setting enabled.
 - **Author**
 - **Last modified** — date and time of the last save, as well as the employee who made the changes.
+
+By default, surveys on the **Published** tab are sorted by publication date, and on the **Unpublished** tab by creation date, newest first. To change the sorting, click the column header.
 
 ## Search and Filters
 
