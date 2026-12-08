@@ -3,7 +3,7 @@ title: Survey Completion by Respondent
 description: How the survey is displayed to the respondent, how navigation, validation, progress saving and response submission work.
 summary: "How a respondent completes and submits a survey"
 order: 3
-updatedAt: 2026-08-24
+updatedAt: 2026-12-08
 ---
 
 The respondent opens the survey via a link in a mobile device or computer browser.
@@ -45,9 +45,11 @@ On submission, the system additionally verifies that the personal link is still 
 
 ## Saving Progress
 
-During completion, the entered data is saved on the device and in the respondent's browser for as long as the survey is available.
+The answers on a page are saved when the respondent clicks `Continue` and the page passes validation. From that moment they are visible in the [Responses](/en/feedback/responses/responses-info) section, even if the respondent does not submit the survey. Answers on the last page are saved only when `Submit` is clicked.
 
-If the respondent refreshes the page and the survey structure has not changed, completion will continue from the same place, and previously entered values will be preserved.
+If the respondent refreshes the page in the same browser and the survey structure has not changed, completion will continue from the same place, and previously entered values will be preserved. No new response is created.
+
+Unfinished completions are not counted in the number of responses, guest ratings, segments, or autotags.
 
 ## Submitting a Response
 
