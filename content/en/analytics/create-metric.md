@@ -169,7 +169,7 @@ The set of available display settings depends on the selected metric.
 
 - **ABS / %** — displays the metric as an absolute value or as a percentage. When **%** is selected, specify the value the percentage is calculated from. For example, for the **Revenue Net** metric you can select **Of Revenue Gross**.
 
-- **Accumulated** — values are summed up sequentially from the beginning of the selected period. "Accumulated" is added to the metric name in the legend.
+- **Accumulated** — values are summed up sequentially from the beginning of the selected period. "Accumulated" is added to the metric name in the legend. For metrics with unique values, such as **Unique Guests**, values are not summed up. Each point shows the number of unique guests from the beginning of the period to that point, and each guest is counted once. For example, there were 100 guests in the first week and 80 in the second, and 30 of them had already visited in the first week. Then the accumulated value for the second week is 150, not 180.
 
 - **Space** — recalculates the metric value per **Area** (per m²) or per **Seats**. The area is taken from the location settings, and the number of seats from the floor plan. If several locations are selected, the metric value is calculated relative to their total area or total number of seats.
 
