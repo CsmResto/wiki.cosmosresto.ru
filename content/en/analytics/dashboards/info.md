@@ -59,7 +59,7 @@ In **Table** mode with **LFL** enabled, each day shows the date of the compariso
 
 ### Full Page View
 
-Widgets from the **Indicator Dynamics** block can be expanded to the whole page. To do this, click the expand button to the right of the **Chart / Table** switch. To return to the dashboard, click the same button again or press **Escape**.
+Widgets from the **Indicator Dynamics** block can be expanded to the whole page. To do this, click the expand button to the right of the **Chart / Table** switch. To return to the dashboard, click the collapse button in the top right corner or press **Escape**.
 
 ![full page view](/en/images/analytics/dashboard-expand-button-en.png)
 

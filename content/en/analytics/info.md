@@ -164,6 +164,15 @@ Click the settings icon next to the grouping selector.
 - **Show Average**
 
 
+## Full Page View
+
+The chart or table can be expanded to the whole page. To do this, click the expand button to the right of the **Chart / Table** switch. To return to the normal view, click the collapse button in the top right corner or press **Escape**.
+
+![full page view](/en/images/analytics/master-chart-expand-en.png)
+
+[[delimiter rows=1]]
+
+
 ## Export
 
 Export is available in both Master Chart modes. The file is downloaded in CSV format.
