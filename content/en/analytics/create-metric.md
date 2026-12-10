@@ -33,6 +33,7 @@ The category determines which metrics and filters are available.
 - **Sales**
 - **Sales by Guests**
 - **Guest Base**
+- **Reservations and Requests**
 
 
 ### 3. Metric
@@ -108,7 +109,36 @@ Frequency and behavior:
 
 - Guest Base — the total number of unique guests accumulated by a certain date. Which guests are included in the base is set in the **Guest Base** field.
 
-### 4. Guest Base
+#### **Reservations and Requests**
+
+Metrics in this category are calculated based on reservations and requests in the selected locations. A reservation created from a request is counted in the reservation metrics, and the request itself remains in the request metrics.
+
+**Reservations**:
+
+- **Reservation Count**.
+- **Guests in Reservations** - the total number of guests specified in reservations, not the number of linked guest profiles.
+- **Avg Party Size in Reservations** - the average number of guests per reservation.
+- **Avg Time from Reservation Creation to Visit** - the time from reservation creation to the start of the visit. Reservations created after the visit start are not included in this metric.
+
+**Requests**:
+
+- **Request Count**.
+- **Guests in Requests** - the total number of guests specified in requests. If the number of guests was changed when creating a reservation from a request, the request metrics keep the original value.
+- **Request to Reservation Conversion** - the share of requests for which a reservation was created. If the reservation is cancelled later, the request still counts as successful.
+- **Avg Request Processing Time** - the time from request creation to the first decision on it: creating a reservation or declining the request. Requests without a decision are not included.
+
+### 4. Calculation Date
+
+Available for the **Reservations and Requests** category. Defines which date of the period a reservation or request is assigned to:
+
+- **By Creation Date** - the date the reservation or request was created. This is the default value for request metrics.
+- **By Visit Date** - the reservation start date or the preferred visit date from the request. This is the default value for reservation metrics. Reservations and requests already created for future dates are also included.
+
+If a visit is rescheduled, the reservation is counted on the new date when calculating by visit date. The request keeps its original preferred visit date.
+
+The same metric can be added to the chart several times with different calculation dates. The selected calculation date is shown in the legend, the value tooltip, and the exported table.
+
+### 5. Guest Base
 
 Available for the **Guest Base** category. Defines the initial list of guests the metric is calculated for:
 
@@ -123,7 +153,7 @@ With the **Selected locations + guests without checks or reservations** option, 
 - in the **Separately** mode, they are displayed separately on the chart and in the table, under the name **Without location**.
 - in the **One VS Others** mode, they are included in the other locations.
 
-### 5. Segment
+### 6. Segment
 
 Available for the **Sales by Guests** and **Guest Base** categories.
 
@@ -133,7 +163,7 @@ You can use static and dynamic segments created in the [**Guest Segments**](/en/
 
 The metric is calculated using the current segment composition as of its last update, not the composition for the selected period. If the segment is deleted, the metric is calculated for **All Guests**.
 
-### 6. Display Settings
+### 7. Display Settings
 
 The set of available display settings depends on the selected metric.
 
@@ -150,6 +180,12 @@ The set of available display settings depends on the selected metric.
 - **Chart Type** — bar or line. The chart type is set separately for each metric, so both types can be used on the same chart.
 
 - **Color** — the color of the metric on the chart
+
+For the **Reservations and Requests** category:
+
+- the average party size and time metrics are displayed only as absolute values, and the request to reservation conversion only as a percentage.
+- for reservation, request, and guest count metrics, the percentage is calculated from the same metric without filters. Selecting another metric as the percentage base is not possible.
+- time metrics are displayed in hours and minutes.
 
 
 ## Metric Filters
