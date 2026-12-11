@@ -94,6 +94,7 @@ Click the gear icon to change the chart display settings.
 - **Show Lines** — enables guide lines when hovering over the chart
 - **Show Values** — displays values directly on the chart
 - **Show Filters** — displays the filters applied to the metric in the tooltip on hover
+- **Show Delta From Previous Point** - displays in the tooltip on hover the percentage change of each metric compared to the previous grouping point, for example day over day or month over month. For the first point of the period and for a point whose previous value is zero, the change is not displayed.
 
 When hovering over a point or bar, information for the corresponding grouping interval is displayed: the period, the selected locations, and the metric name and value. If there are several metrics on the chart, the tooltip shows the value of each of them.
 
