@@ -3,7 +3,7 @@ title: Responses and Working with Responses
 description: Viewing, filtering, manually adding and deleting survey responses.
 summary: "Viewing, filtering, adding, and deleting responses"
 order: 1
-updatedAt: 2026-12-08
+updatedAt: 2026-12-11
 ---
 
 The **Responses** section is used for viewing and analyzing survey results. Responses can be opened within a specific survey or in the general table across all available surveys.
@@ -42,14 +42,14 @@ By default, the table displays the following columns:
 - **Added By** — for a manual response, shows the employee who entered the data.
 - **Guest**
 - **Phone**
-- **Text Responses** — the number of text comments in the response, including text in the `Custom option` field.
+- **Text Responses** — the number of text comments in the response, including text in the `Custom option` field. Click the number to read the comments without opening the response: the **Text Responses** window shows the question, its helper text (if filled in) and the respondent's text for each comment. Comments follow the order of questions in the survey.
 - **Ratings** — ratings left in `Rating` (marked with a star) and `NPS` (marked with a smiley) type questions. The icon color depends on the rating value on the question's scale.
 
 The following columns can be enabled additionally. When enabled, they appear in the table according to the column order in the settings:
 
 - **Response**
 - **Questions Answered** — how many answered questions have already been saved. Answers are saved when the respondent moves to the next page and when the survey is submitted.
-- **Channel** — delivery channel, if the survey was sent via mailing. For a public link and manual entry, the field may be empty.
+- **Channel** — delivery channel, if the survey was sent via mailing: `Email`, `SMS` or `WhatsApp`. For a public link and manual entry, the field may be empty.
 - **Trigger** — the event after which the mailing was sent.
 - **Triggered At** — date and time of the event.
 - **Tables** — tables associated with the event.
@@ -86,7 +86,7 @@ The **Period** filter selects responses by a date that depends on the response s
 **Depending on the available data, responses can be filtered by the following parameters:**
 
 - **Added By** — the employee who added the manual response, or the system;
-- **Channel**
+- **Channel** — `Email`, `SMS` or `WhatsApp`;
 - **Device**
 - **Guest** — one or more guests. Start typing a name, phone number, or card number and select the guest from the list;
 - **Has Text Responses**
