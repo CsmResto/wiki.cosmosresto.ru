@@ -22,6 +22,7 @@ Surveys can be used for the following tasks:
 - Sending personal surveys to guests via mailings.
 - Collecting ratings of the visit, service or quality.
 - Taking individual ratings into account in guest statistics.
+- Assigning autotags to guests based on their answers.
 - Analyzing responses by surveys, guests, sources, channels and related events.
 
 [[delimiter rows=1]]
@@ -30,7 +31,7 @@ Surveys can be used for the following tasks:
 
 The list is divided into published and unpublished surveys.
 
-<!-- ![responses](/ru/images/surveys/surveys/survey-info1.png) -->
+![surveys](/en/images/surveys/surveys/survey-info1-en.png)
 
 [[delimiter rows=1]]
 
@@ -46,19 +47,19 @@ The list is divided into published and unpublished surveys.
 The table can display the following data:
 
 - **Creation date**.
-- **Publication date** - date and time of the last publication. Displayed for published surveys and updated with each publication.
+- **Published At** - date and time of the last publication. Displayed for published surveys and updated with each publication.
 - **Name** - the column can be sorted alphabetically.
 - **Location**.
 - **Responses** - the number of active responses for the survey. The value is not reset after unpublishing or republishing.
-- **In guest statistics** - shows whether the survey has at least one question with the **Include in guest statistics** setting enabled.
+- **Include in Overall Guest Rating** - shows whether the survey has at least one question with the **Include in Overall Guest Rating** setting enabled.
 - **Author**.
-- **Last modified** - date and time of the last save, as well as the employee who made the changes.
+- **Last Update** - date and time of the last save, as well as the employee who made the changes.
 
 By default, surveys on the **Published** tab are sorted by publication date, and on the **Unpublished** tab by creation date, newest first. To change the sorting, click the column header.
 
 ## Search and Filters
 
-<!-- ![responses](/ru/images/surveys/surveys/survey-info2.png) -->
+![surveys](/en/images/surveys/surveys/survey-info2-en.png)
 
 [[delimiter rows=1]]
 
@@ -67,8 +68,8 @@ Use the available filters to search for the survey you need.
 - **Search** - searches by survey name. Enter at least 3 characters.
 - **Geo** - leaves in the list surveys for the selected available locations.
 - **Author** - filters surveys by the employee who created them. The list of authors depends on the active tab, the selected locations and your access rights.
-- **Last modified** - limits the list by the date of the last modification.
-- **Has responses** - allows you to show only surveys with responses or only surveys without responses.
+- **Last Update** - limits the list by the date of the last modification.
+- **Has Responses** - allows you to show only surveys with responses or only surveys without responses.
 - **Status** - available on the **Unpublished** tab and allows you to filter drafts, unpublished and deactivated surveys.
 
 ## Survey Statuses
@@ -93,3 +94,5 @@ A survey in any status can be duplicated. The copy is always created as a new dr
 [[/info]]
 
 [[delimiter rows=3]]
+
+---
