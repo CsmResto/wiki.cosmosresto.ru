@@ -3,7 +3,7 @@ title: Mailing Log
 description:
 summary: "Columns, filters, and log export"
 order: 1
-updatedAt: 2026-09-29
+updatedAt: 2026-12-14
 ---
 
 [[delimiter rows=1]]
@@ -24,7 +24,7 @@ Click a row in the table to open the **Mailing Log Info** sidebar with detailed 
 
 [[delimiter rows=1]]
 
-The **Recipient** block shows the guest's name, phone number, loyalty card number, and autotags.
+The **Recipient** block shows the guest's name, phone number, loyalty card number, and tags. To open the guest profile, click the button with the guest icon next to the card number. The profile opens in a new browser tab.
 
 If files are attached to the message, for example an HTML email template, they are displayed in the **Attachments** block. Click a file to download it.
 
