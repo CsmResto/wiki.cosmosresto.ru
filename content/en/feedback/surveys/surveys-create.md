@@ -99,27 +99,27 @@ You can add and manage the order of survey pages at the top of the form. Click o
 
 The following basic parameters are available for questions:
 
-- **Question type** - determines the answer format: **Rating**, **NPS**, **Choice** or **Input**.
+- **Type** - determines the answer format: **Rating**, **NPS**, **Choice** or **Input**.
 - **Required** - if enabled, the respondent will not be able to continue or submit the survey without an answer. This setting is enabled by default.
-- **Question text** - a required field.
-- **Explanation** - additional text under the question.
+- **Question** - a required field.
+- **Helper Text** - additional text under the question.
 
 #### Rating
 
 The **Rating** type is used for a quantitative assessment of the visit, service or another indicator.
 
-<!-- ![responses](/ru/images/surveys/surveys/survey-create5.png) -->
+![surveys](/en/images/surveys/surveys/survey-create5-en.png)
 
 [[delimiter rows=1]]
 
 **Available settings:**
 
-- **Display type** - **Stars** or **Numbers**.
-- **Scale** - **5-point scale** (default) or **10-point scale**.
-- **Include in guest statistics** - allows the rating to be used in auto-tag conditions and is included in guest statistics. The setting is available only for the 5-point scale.
+- **Rating Display** - **Stars** or **Numbers**.
+- **Rating Scale** - **5-point scale** (default) or **10-point scale**.
+- **Include in Overall Guest Rating** - the rating is included in guest statistics and is taken into account in the **Average Rating** autotag parameter. The setting does not affect the **Survey Response** parameter. The setting is available only for the 5-point scale.
 
 [[info type=custom color=#E06823]]
-If a response has several **Rating** type questions with the guest statistics setting enabled, the system uses the average value of these ratings for this response.
+If a response has several **Rating** type questions with the **Include in Overall Guest Rating** setting enabled, the system uses the average value of these ratings for this response.
 [[/info]]
 
 #### NPS
@@ -217,3 +217,5 @@ The **Design** section changes only the appearance of the web form and does not 
 - Background image darkening.
 
 [[delimiter rows=3]]
+
+---
