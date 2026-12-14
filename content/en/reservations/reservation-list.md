@@ -59,6 +59,16 @@ Click an order number to open the **Order Details** window over the sidebar. The
 
 [[delimiter rows=1]]
 
+## Guest Information
+
+Hover over a guest in the table to view brief information about the guest and the reservation: time, party size, phone number, loyalty card number, tags, and notes.
+
+To open the guest profile, click the button with the guest icon in the upper-right corner of the tooltip. The profile opens in a new browser tab.
+
+![Guest information tooltip](/en/images/reserve/reservation-list/reservation-list-hint-en.png)
+
+[[delimiter rows=1]]
+
 ## Table Settings
 
 To change the displayed columns, click the table settings button in the upper-right corner.

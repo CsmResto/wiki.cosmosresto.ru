@@ -3,7 +3,7 @@ title: Responses and Working with Responses
 description: Viewing, filtering, manually adding and deleting survey responses.
 summary: "Viewing, filtering, adding, and deleting responses"
 order: 1
-updatedAt: 2026-12-11
+updatedAt: 2026-12-14
 ---
 
 The **Responses** section is used for viewing and analyzing survey results. Responses can be opened within a specific survey or in the general table across all available surveys.
@@ -122,6 +122,14 @@ The details window may display:
 - Tables.
 - Employees who served the guest.
 - Answers to the survey questions. If the survey has not been submitted yet, answers from the pages already completed are shown.
+
+### Opening the Guest Profile
+
+Hover over the guest's name in the response window to view brief information about the guest. To open the guest profile, click the button with the guest icon in the upper-right corner of the tooltip. The profile opens in a new browser tab.
+
+![Guest information tooltip](/en/images/surveys/responses/response-guest-hint-en.png)
+
+[[delimiter rows=1]]
 
 ## Adding a Response Manually
 
