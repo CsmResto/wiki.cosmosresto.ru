@@ -42,10 +42,7 @@ Mapping is set up in the **Edit Mapping** window, which opens when you click a t
 
 In the **POS References** field, select one or more iiko payment types. The list offers **Search** and **Select All**. Confirm the selection with **Apply** and save the mapping with **Save**. Selected types are shown in the field, and an unneeded one can be removed with the cross.
 
-[[gallery gap=12 layout=carousel]]
-![Edit Mapping](/en/images/settings/pos-integration/pos-edit-en.png)
-![iiko payment types list](/en/images/settings/pos-integration/pos-edit-list-en.png)
-[[/gallery]]
+![Edit Mapping](/en/images/settings/pos-integration/pos-edit-list-en.png)
 
 [[delimiter rows=1]]
 
@@ -53,6 +50,8 @@ One iiko payment type can be mapped to only one CosmosResto payment type. To mov
 
 [[info type=custom color=#E06823]]
 Changing the mapping may significantly affect how the POS system works. Before saving, make sure the selected iiko payment types belong to the correct CosmosResto payment type.
+
+Changing the mapping does not affect orders that have already been loaded. The new mapping applies to the following orders.
 [[/info]]
 
 [[tab Financial Payment Types]]
@@ -106,6 +105,8 @@ Changing the rules does not affect transactions that have already been created. 
 ## Refreshing Data
 
 The list of payment types is loaded from iiko. The **Refresh data** button in the upper right corner of the page starts synchronization with the POS: it loads new payment types and updates existing ones. Use it after a payment type has been added or renamed in iiko.
+
+A new payment type can also appear without a refresh: if an order with this type comes from iiko, the type is automatically added to **Unassigned**.
 
 If the **POS References** field shows **Nothing here yet**, the data from iiko has not been loaded yet. Click **Refresh data**. If the list is still empty, check the iiko connection or contact CosmosResto support.
 
