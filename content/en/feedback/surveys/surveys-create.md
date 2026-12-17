@@ -3,7 +3,7 @@ title: Creating and Configuring a Survey
 description: Creating a survey, configuring questions, screens, transition conditions and appearance.
 summary: "Survey details, page types, and question types"
 order: 2
-updatedAt: 2026-12-08
+updatedAt: 2026-12-16
 ---
 
 The builder allows you to assemble a survey from pages and questions, configure the completion scenario and design the form for the respondent.
@@ -50,7 +50,7 @@ Use a page with questions to collect answers. One page can contain one or more q
 
 The start screen is displayed before the questions and there can only be one. It can be used for a welcome message, explaining the purpose of the survey, or obtaining consent for the processing of personal data.
 
-On the start screen, you can add text and variables, add an image, enable consent for the processing of personal data, and add the ability to unsubscribe from survey mailings.
+On the start screen, you can add text and variables, choose the text size, add an image, enable consent for the processing of personal data, and add the ability to unsubscribe from survey mailings.
 
 - **Information screen**.
 
@@ -67,6 +67,14 @@ On the final screen, you can add text, variables, an image and the ability to un
 [[info type=custom color=#E06823]]
 If a survey has several final screens and transition conditions are not configured, the respondent is shown the first final screen in order.
 [[/info]]
+
+#### Start Screen Text Size
+
+The **Text size** field sets how large the welcome text is displayed: **Large**, **Medium**, **Normal** or **Compact**. For a long welcome message, **Normal** or **Compact** works better, so that the text does not take up the whole phone screen.
+
+The selected size is shown in the preview right away. The respondent will see the text in the same size.
+
+![responses](/en/images/surveys/surveys/survey-text-size-en.png)
 
 #### Consent for Processing of Personal Data
 
