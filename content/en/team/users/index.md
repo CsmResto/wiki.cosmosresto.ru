@@ -1,8 +1,7 @@
 ---
 title: "Users"
-summary: "Page under development"
+summary: "Creating users"
+description: "Everything about the Users section: creating and editing users, working with roles."
 icon: users
 order: 1
 ---
-
-[[empty-state: This page is being drafted, we will publish it soon.]]
