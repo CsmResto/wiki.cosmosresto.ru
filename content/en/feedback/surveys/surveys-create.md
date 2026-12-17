@@ -70,7 +70,7 @@ If a survey has several final screens and transition conditions are not configur
 
 #### Start Screen Text Size
 
-In the **Text size** field, choose how large the welcome text is displayed: **Large**, **Medium**, **Normal** or **Compact**. For example, if the welcome message is long, choose **Normal** or **Compact** so that the text does not take up the whole phone screen.
+The **Text size** field sets how large the welcome text is displayed: **Large**, **Medium**, **Normal** or **Compact**. For a long welcome message, **Normal** or **Compact** works better, so that the text does not take up the whole phone screen.
 
 The selected size is shown in the preview right away. The respondent will see the text in the same size.
 
