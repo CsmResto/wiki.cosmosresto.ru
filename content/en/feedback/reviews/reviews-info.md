@@ -1,12 +1,12 @@
 ---
 title: Reviews from External Platforms
-description: Viewing guest reviews from Yandex Maps, 2GIS and other platforms, rating statistics, filters and the review card.
+description: Viewing guest reviews from Google Maps and other platforms, rating statistics, filters and the review card.
 summary: "Platform reviews, rating statistics and filters"
 order: 1
 updatedAt: 2026-12-17
 ---
 
-The **Reviews** section brings together guest reviews of your venues from external platforms such as Yandex Maps, 2GIS, Google Maps and others. Here you can track the reputation of a single venue or the whole chain, find negative reviews and read the replies your restaurant has published on the platform.
+The **Reviews** section brings together guest reviews of your venues from external platforms such as Google Maps, Yandex Maps and others. Here you can track the reputation of a single venue or the whole chain, find negative reviews and read the replies your restaurant has published on the platform.
 
 The section is available under **Feedback** → **Reviews**. It is available to employees whose roles include the **Reviews** permission.
 
