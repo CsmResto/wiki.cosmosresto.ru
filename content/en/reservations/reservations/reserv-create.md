@@ -139,6 +139,10 @@ More about creating and using tags can be read in the article **[Reservation Tag
 ### 8. Comment
 In the comment you can specify any necessary information about the reservation.
 
+[[info type=custom color=#E06823]]
+For quick entry of standard comments, there are comment tags under the field - ready-made text snippets set up for each location. Read more in the article **[Comment Tags](https://wiki.cosmosresto.ru/en/reservations/settings/comment-tags/)**.
+[[/info]]
+
 ### 9. Reservation Status
 It shows whether the reservation is confirmed or if the guest cancelled it. You can select it only manually in the sidebar when creating or editing a reservation.
 
