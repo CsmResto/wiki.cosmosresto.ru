@@ -3,7 +3,7 @@ title: Creating a Reservation
 description: How to create a reservation. Description of fields
 summary: "Ways to create a reservation and sidebar fields"
 order: 3
-updatedAt: 2026-09-22
+updatedAt: 2026-12-18
 ---
 ## Methods of Creating a Reservation
 You can create a reservation in three ways. This helps you choose the most convenient option depending on the situation and speeds up work with the functionality.
@@ -12,16 +12,16 @@ You can create a reservation in three ways. This helps you choose the most conve
 
 [[delimiter rows=1]]
 
-### 1. Selecting a Time Interval on the **Timeline**
+### 1. Selecting a Time Interval on the Timeline
 
-1. Find a suitable time and table on the `timeline`.
+1. Find a suitable time and table on the timeline.
 2. Hover over the timeline cell - a **+** appears in it. A single click will open the sidebar to set up the reservation. Click and drag right or left will immediately set the required reservation duration. Dragging up or down will allow you to select multiple tables.
 3. In the opened sidebar specify the guest.
 4. Add tables or if necessary change the selected table.
 5. If necessary, edit the interval or reservation date.
-6. Fill in the remaining fields — number of guests, comment, reservation source, tags.
+6. Fill in the remaining fields - number of guests, comment, reservation source, tags.
 7. Disable or keep SMS notification about the reservation.
-8. To save the reservation click `Save`.
+8. To save the reservation, click **Create**.
 
 ### 2. Quick Reservation for Walk-in Guests
 
@@ -33,54 +33,50 @@ The button with a walking person icon above the **+** button creates a quick res
 2. In the opened sidebar specify the guest.
 3. If necessary, select one or more tables.
 4. If necessary, edit the interval or reservation date.
-5. Fill in the remaining fields — number of guests, comment, reservation source, tags.
+5. Fill in the remaining fields - number of guests, comment, reservation source, tags.
 6. Disable or keep SMS notification about the reservation.
-7. To save the reservation click `Save`.
-
+7. To save the reservation, click **Create**.
 
 ### Sidebar
 When you select any of the methods, a sidebar opens. It is here that all information about the reservation is filled in. In the panel you can add or change a guest, select or change a table, specify an interval, number of guests, add a comment and see the reservation change history. The reservation source, status and SMS sending parameters are also indicated there.
-
 
 <!-- ![reserv-sidebar](/ru/images/reserve/reserv-sidebar1.2.png) -->
 
 [[delimiter rows=1]]
 
-
 [[info type=custom color=#E06823]]
 To create a reservation, it is enough to specify **a guest**, the remaining fields will be filled in by default.
 [[/info]]
 
-
 ### 1. Guest
-When you click on a guest, a second sidebar opens. In it, you can find a guest, leave the reservation without a specific guest, or create a new one.
+You can select a guest right in the reservation sidebar, without opening a second sidebar.
 
-![reserv-guest1](/en/images/reserve/reserv-guest-select-en.png)
+![reserv-guest-search](/en/images/reserve/reserv-guest-search-en.png)
 
 [[delimiter rows=1]]
 
-1. Find a guest by phone number, name or loyalty card and add them to the reservation.
-2. Do not add a specific guest - select **Walk-in Guest** or click the ghost icon next to the guest field. A **Guest name** field appears below the guest field - fill it in to address the guest by name, or leave it empty. No new guest is created in the database.
-3. Create a new guest and add them to the reservation.
+- **Guest search.** Start typing a phone number, name or loyalty card number in the **Select Guest** field - a list of matching guests with their names and phone numbers opens below the field. Click a guest to add them to the reservation.
+- **New guest.** If the guest is not in the database, click **New Guest** at the bottom of the list.
+- **No specific guest.** Click the ghost icon button to the right of the guest field. A **Guest name** field appears below the guest field - fill it in to address the guest by name, or leave it empty. No new guest is created in the database.
+
+The arrow button to the right of the ghost icon opens a second sidebar with the same actions.
 
 #### Creating a Guest
 To create a new guest, you need to specify the following data:
-1. Name (Last name is not required)
-2. Phone number
-3. Gender
+- Name (last name is not required)
+- Phone number
+- Gender
 
 <!-- ![reserv-guest2](/ru/images/reserve/reserv-guest-create.jpg) -->
 
 [[delimiter rows=1]]
 
-
 [[info type=custom color=#E06823]]
-More about creating a guest can be read in the article **[Create Guest](/en/marketing/guests/guests-create)**.
+More about creating a guest can be read in the article **[Create Guest](https://wiki.cosmosresto.ru/en/marketing/guests/guests-create/)**.
 [[/info]]
 
-
 ### 2. Table Selection {#multireserve}
-You can select one or more tables for a reservation. Assigning a table right away is optional — a reservation can be saved without a table and the table can be selected later.
+You can select one or more tables for a reservation. Assigning a table right away is optional - a reservation can be saved without a table and the table can be selected later.
 
 If several tables are selected for one reservation, it is considered a multi-reservation. In a multi-reservation, tables must be occupied continuously: there must be no gaps between the reservation times of different tables.
 
@@ -89,9 +85,9 @@ More about multi-reservations can be read in the article **[Multi-Table Reservat
 [[/info]]
 
 To select multiple tables:
-1. In the sidebar, enable `Select multiple tables`.
+1. In the sidebar, enable **Select multiple tables**.
 2. Find the required tables in the list. You can use search by name, filters and sorting.
-3. Select the tables and click `Apply`.
+3. Select the tables and click **Apply**.
 
 <!-- ![reserv-multitable](/ru/images/reserve/reserv-table-multiselect.jpg) -->
 
@@ -104,9 +100,8 @@ Start time is a multiple of 15-minute intervals. By default, when creating a res
 For example, it is now 18:12, when creating a reservation, time 18:15 will be specified.
 [[/info]]
 
-
 ### 4. Duration
-Reservation duration is also a multiple of 15 minutes. By default, when creating using the `+Add Reservation` button, 2 hours is specified.
+Reservation duration is also a multiple of 15 minutes. By default, when creating with the **+** button, 2 hours is specified.
 
 <!-- `screenshot with intervals on timeline` -->
 
@@ -143,15 +138,15 @@ More about creating and using tags can be read in the article **[Reservation Tag
 In the comment you can specify any necessary information about the reservation.
 
 ### 9. Reservation Status
-It shows whether the reservation is confirmed or if the guest cancelled it. You can select it only manually in the sidebar when creating or editing a reservation. 
+It shows whether the reservation is confirmed or if the guest cancelled it. You can select it only manually in the sidebar when creating or editing a reservation.
 
 Three statuses are available when creating a reservation:
-- Confirmed *(Selected by default when creating a reservation for today)*
-- Not confirmed *(Selected by default when creating a reservation for a future date)*
-- In progress
+- **Confirmed** - selected by default when creating a reservation for today.
+- **Not confirmed** - selected by default when creating a reservation for a future date.
+- **In progress**
 
 [[info type=custom color=#E06823]]
-There are a total of **five statuses** for reservations. More about statuses can be read in the article **[Reservation Statuses](/en/reservations/reservations/reserv-status)**.
+There are a total of **five statuses** for reservations. More about statuses can be read in the article **[Reservation Statuses](https://wiki.cosmosresto.ru/en/reservations/reservations/reserv-status/)**.
 [[/info]]
 
 ### 10. SMS Notification
@@ -160,3 +155,7 @@ If a reservation is created for the future, after selecting a guest you can choo
 <!-- [[info type=custom color=#E06823]]
 More about configuring notifications can be read in this [article](/ru/reservations/reservations/guest-create).
 [[/info]] -->
+
+[[delimiter rows=3]]
+
+---
