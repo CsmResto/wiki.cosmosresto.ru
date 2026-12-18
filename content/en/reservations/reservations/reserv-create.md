@@ -94,14 +94,16 @@ To select multiple tables:
 **Reservation without a table.** If it is not yet clear at the time of creating the reservation which table to seat the guest at, the table can be selected later. A reservation without an assigned table is displayed in a separate **No Table** sidebar until a table is assigned.
 
 ### 3. Reservation Date and Start Time
-Start time is a multiple of 15-minute intervals. By default, when creating a reservation by button, the *nearest time that is a multiple of 15 minutes* is specified.
+Start hours and minutes are entered manually, accurate to the minute: the entered time is not rounded. By default, when creating a reservation by button, the *current time accurate to the minute* is specified.
 
 [[info type=custom color=#E06823]]
-For example, it is now 18:12, when creating a reservation, time 18:15 will be specified.
+For example, it is now 18:12, when creating a reservation, time 18:12 will be specified.
 [[/info]]
 
 ### 4. Duration
-Reservation duration is also a multiple of 15 minutes. By default, when creating with the **+** button, 2 hours is specified.
+Duration is also entered in hours and minutes, accurate to the minute. The minimum duration is 15 minutes. By default, when creating with the **+** button, 2 hours is specified.
+
+**Reservation Interval** below the fields shows the start and end time of the reservation. On the timeline, the reservation is shown by its exact start and end time.
 
 <!-- `screenshot with intervals on timeline` -->
 
