@@ -29,16 +29,16 @@ The detailed block always preserves the structure of the survey questions. If a 
 ![responses](/ru/images/surveys/responses/response-export2.png)
 [[/gallery]] -->
 
-1. Open a survey from the list of surveys
-2. Click `View responses`
-3. Click the export button
+1. Open a survey from the list of surveys.
+2. Click **View responses**.
+3. Click the export button.
 
 If the export is performed from the **Responses** tab of a specific survey:
 
-- Each question is exported into a separate column;
-- The column name becomes the text of the question;
-- Questions are arranged in the same order as in the survey;
-- Values for each question are filled in the response row.
+- each question is exported into a separate column.
+- the column name becomes the text of the question.
+- questions are arranged in the same order as in the survey.
+- values for each question are filled in the response row.
 
 This format is convenient to use when you need to compare respondents' answers to the same set of questions.
 
@@ -48,24 +48,28 @@ This format is convenient to use when you need to compare respondents' answers t
 
 [[delimiter rows=1]]
 
-1. Open the section `Feedback -> Responses`
-2. Set filtering and other table parameters
-3. Click the export button
+1. Open the **Feedback → Responses** section.
+2. Set filters and other table parameters.
+3. Click the export button.
 
 If the export is performed from the general **Responses** table:
 
-- The survey name is added to the export;
-- Questions and answers are output through the `Question` and `Answer` fields;
-- The export takes into account the selected filters by period, locations, surveys and other parameters.
+- the survey name is added to the export.
+- questions and answers are output through the **Question** and **Answer** fields.
+- the export takes into account the selected filters by period, locations, surveys and other parameters.
 
 This option is suitable for analyzing data across several surveys at once.
 
 ## Response Format by Question Type
 
-- **Rating and NPS** — a numeric value is exported.
-- **Input** — the entered text is exported. If a question has several fields, their values are saved together. For specialized fields, for example first name, last name or phone number, the field name and the entered value are specified.
-- **Choice** — the selected options are exported. If the respondent used `Custom option`, its text is also included in the value.
+- **Rating and NPS** - a numeric value is exported.
+- **Input** - the entered text is exported. If a question has several fields, their values are saved together. For specialized fields, for example first name, last name or phone number, the field name and the entered value are specified.
+- **Choice** - the selected options are exported. If the respondent used **Custom option**, its text is also included in the value.
 
 [[info type=custom color=#E06823]]
 Deleted responses are not included in the export.
 [[/info]]
+
+[[delimiter rows=3]]
+
+---
