@@ -3,7 +3,7 @@ title: Список заказов
 summary: "Вкладки заказов, столы и зоны, стоп-лист"
 description: Информация и действия, доступные на экране списка заказов.
 order: 2
-updatedAt: 2026-12-22
+updatedAt: 2026-12-28
 ---
 
 ![Список заказов](/ru/images/waiter/waiter-orderlist-main.png "230")
@@ -116,9 +116,9 @@ updatedAt: 2026-12-22
 Позволяет настроить общие настройки заказов.
 
 1. Включить **стирание текста в поиске** после добавления позиции.
-2. Добавить **кнопку скрытия поданных позиций**.
+2. Включить **скрытие поданных позиций**: в меню **•••** заказа появится пункт **Скрыть поданные позиции**. Подробнее - в статье **[Детализация заказа](https://wiki.cosmosresto.ru/ru/waiter-app/waiter-order-details/#served)**.
 
-![waiter](/ru/images/waiter/waiter-orderlist5.png)
+![Настройки заказа](/ru/images/waiter/waiter-served-settings.png "230")
 
 [[delimiter rows=1]]
 
